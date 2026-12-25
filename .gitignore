@@ -1,0 +1,16 @@
+node_modules
+dist
+.vite
+test-results
+playwright-report
+
+# local capture / reference assets
+refs/
+refs2/
+review/
+scripts/review*.mjs
+tests/ego-*.mjs
+current-game.png
+current-game-v2.png
+review-desktop-01.png
+review-desktop-full-02.png
